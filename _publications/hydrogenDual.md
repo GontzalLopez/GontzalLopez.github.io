@@ -1,0 +1,13 @@
+---
+title: "CFD analysis of diesel injection strategies in a marine diesel–H2 dual fuel engine with double pilot fuel injection"
+collection: publications
+permalink: /publications/hydrogenDual
+venue: 'Energies'
+citation: '<i><b>Lopez-Ruiz G.</b></i>, Romero-Anton N., Uriondo-Arrue Z., Sforza L. ,Lucchini T.'
+---
+
+[[Publication]](https://www.sciencedirect.com/science/article/abs/pii/S0360319926026170?via%3Dihub)
+
+## Abstract
+The present work investigates the effects of double-pulse diesel pilot injection strategies on the performance and emissions of a four-stroke marine diesel engine converted to dual-fuel operation with port-fuel hydrogen injection. Double-pulse diesel pilot injection has been extensively investigated in conventional diesel engines. However, for dual diesel–hydrogen engines, the literature still lacks studies examining the combined influence of diesel pilot Start of Injection (SOI) and the pre-/main-injection mass fractions. Additionally, hydrogen slip has not yet been thoroughly investigated, despite being a key parameter for accurately quantifying the fraction of hydrogen effectively combusted. This work addresses these gaps by combining experimental testing with three-dimensional Computational Fluids Dynamics (CFD) simulations using the Lib-ICE library implemented in OpenFOAM. The numerical model was first validated under both diesel-only and dual-fuel operation, comparing in-cylinder pressure, heat release, and NOx emissions at three fuel injection pressures (FIP)(600, 800, and 1000 bar) with a hydrogen energy share of 32%, resulting in a diesel consumption reduction of 25 %. Subsequently, a parametric study was performed analysing the combined effect of diesel pilot SOI timings and the pre-/main-injection split, with pre-injection mass fractions of 8%, 20%, and 40%. Results show that low pre-injection fractions of 8% leads to high hydrogen slip, while intermediate and high pre-injection fractions (20% and 40%) enhance hydrogen combustion. Advancing the main- or pre-injection timings further improves hydrogen utilization, although higher pre-injected diesel mass increases NOx emissions. Trade-off analysis between hydrogen slip and NOx indicates that the optimal configuration corresponds to the pre-injection mass fraction of 20% with SOIp = −17 Crank Angle (CA) and SOIm = −2 CA, achieving near-complete hydrogen utilization (3%–5% slip) with a moderate NOx increase relative to the reference diesel operation at 800 bar FIP. The optimal case also reduces CO2 emissions by 35% relative to the reference diesel operation, in line with the International Maritime Organization (IMO) decarbonization pathway targeting a 40% reduction in carbon intensity by 2030.
+
