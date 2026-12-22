@@ -15,8 +15,6 @@ In general, I support the use of open-source tools and promote them in both teac
 
 <p align="center">
   <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmFzc3hobTVsdDJkenpubnl2eTAxb2c0ZGptN2tmaTJpMWdmMzU4NiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/dCfkMzIDsoXrAbcwXV/giphy.gif&ct=g" alt="Alt Text" width="200"/>
-
-  <!-- Add more images as needed -->
 </p>
 
 
