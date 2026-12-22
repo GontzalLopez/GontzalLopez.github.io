@@ -2,7 +2,7 @@
 title: "CFD analysis of diesel injection strategies in a marine diesel–H2 dual fuel engine with double pilot fuel injection"
 collection: publications
 permalink: /publications/hydrogenDual
-venue: 'Energies'
+venue: 'International Journal of Hydrogen Energy'
 citation: '<i><b>Lopez-Ruiz G.</b></i>, Romero-Anton N., Uriondo-Arrue Z., Sforza L. ,Lucchini T.'
 ---
 
