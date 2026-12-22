@@ -11,6 +11,11 @@ For proper citations, refer [Scopus Author](https://www.scopus.com/authid/detail
 <br>
 ORCID profile: [Orcid Gontzal Lopez-Ruiz](https://orcid.org/0000-0002-9721-8457)<br>
 <br>
+<b>[CFD analysis of diesel injection strategies in a marine diesel–H2 dual fuel engine with double pilot fuel injection](http://GontzalLopez.github.io/publications/hydrogenDual)</b> <br>
+<i><b>Lopez-Ruiz G.</b></i>, Romero-Anton N., Uriondo-Arrue Z., Sforza L. ,Lucchini T.<br>
+<i>International Journal of Hydrogen Energy, elsevier</i>.
+<br>
+<br>
 <b>[An assessment of the operating conditions of the micromix combustion principle for low NOx industrial hydrogen burners: Numerical and experimental approach](http://GontzalLopez.github.io/publications/Energy_micromix2)</b> <br>
 <i><b>Barreiro P.</b></i>, Alava, I., Blanco J.M., Peña A., Lopez-Ruiz G.<br>
 <i>Energy journal, elsevier</i>.
