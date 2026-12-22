@@ -13,8 +13,13 @@ I obtained my PhD degree in Engineering Physics at the University of the Basque 
 In general, I support the use of open-source tools and promote them in both teaching and research through Linux-based operating systems and open-source software. I also encourage critical reflection on technological development and advocate for alternative technological models that are shared, community-based, local and distributed.
 
 <p align="center">
-  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmFzc3hobTVsdDJkenpubnl2eTAxb2c0ZGptN2tmaTJpMWdmMzU4NiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/dCfkMzIDsoXrAbcwXV/giphy.gif&amp;ct=g" alt="GIF animatua" width="200">
+  <img
+    src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmFzc3hobTVsdDJkenpubnl2eTAxb2c0ZGptN2tmaTJpMWdmMzU4NiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/dCfkMzIDsoXrAbcwXV/giphy.gif"
+    alt="GIF animatua"
+    width="200"
+  >
 </p>
+
 
 
 
